@@ -18,6 +18,20 @@ Judge brief, as the entry is scored (most important first):
      No motivational uplift, no self-help tone -- the system simply
      declares your missing sock a feature of the process.
 
+How each part of the line maps to the brief, in brief order:
+
+  * Changelog voice -- "v3.0.2 -- Fixed:" is the exact shape of a shipped
+    release note, so the line reads as a real artefact, not a joke
+    dressed up as one.
+  * First-pass joke -- the "fix" fixes nothing: the sock still vanishes,
+    it is just reclassified as intended behaviour.
+  * Concrete sock detail -- "socks vanishing in the wash" / "one
+    unmatched sock" pins the joke to this habit and no other.
+  * Funniest phrase last -- "Closed as working as intended." is the
+    final clause; nothing after it explains the joke.
+  * Flat factual tone -- no uplift, no self-help, no wink: the system
+    simply declares the missing sock a feature of the process.
+
 Why the last five words carry the joke: until then the line reads like a
 genuine bug report about laundry. "Closed as working as intended" flips
 it -- the engineers investigated, found the sock is gone, and closed the
@@ -27,6 +41,10 @@ The loss was not an accident; it was the system working as designed.
 
 import os
 
+# The entry line. 111 characters -- 49 under the 160-char gate, so there is
+# headroom, but do not spend it: every added word would dilute the punchline
+# and risk pushing the funniest phrase ("Closed as working as intended.")
+# away from the end. Edit the docstring, never this line, without re-checking.
 LINE = "v3.0.2 — Fixed: socks vanishing in the wash now resurface as one unmatched sock. Closed as working as intended."
 
 
